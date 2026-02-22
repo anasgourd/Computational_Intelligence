@@ -1,0 +1,118 @@
+[System]
+Name='TSK_Model1'
+Type='sugeno'
+Version=2.0
+NumInputs=5
+NumOutputs=1
+NumRules=32
+AndMethod='prod'
+OrMethod='probor'
+ImpMethod='prod'
+AggMethod='sum'
+DefuzzMethod='wtaver'
+
+[Input1]
+Name='feature1'
+Range=[0 1]
+NumMFs=2
+MF1='mf1':'gbellmf',[0.4167 2.5 -2.776e-17]
+MF2='mf2':'gbellmf',[0.4167 2.5 1]
+
+[Input2]
+Name='input2'
+Range=[0 1]
+NumMFs=2
+MF1='mf1':'gbellmf',[0.4167 2.5 -2.776e-17]
+MF2='mf2':'gbellmf',[0.4167 2.5 1]
+
+[Input3]
+Name='input3'
+Range=[0 1]
+NumMFs=2
+MF1='mf1':'gbellmf',[0.4167 2.5 -2.776e-17]
+MF2='mf2':'gbellmf',[0.4167 2.5 1]
+
+[Input4]
+Name='input4'
+Range=[0 1]
+NumMFs=2
+MF1='mf1':'gbellmf',[0.4167 2.5 -2.776e-17]
+MF2='mf2':'gbellmf',[0.4167 2.5 1]
+
+[Input5]
+Name='input5'
+Range=[0 1]
+NumMFs=2
+MF1='mf1':'gbellmf',[0.4167 2.5 -2.776e-17]
+MF2='mf2':'gbellmf',[0.4167 2.5 1]
+
+[Output1]
+Name='output1'
+Range=[100 150]
+NumMFs=32
+MF1='mf1':'constant',[100]
+MF2='mf2':'constant',[101.612903225806]
+MF3='mf3':'constant',[103.225806451613]
+MF4='mf4':'constant',[104.838709677419]
+MF5='mf5':'constant',[106.451612903226]
+MF6='mf6':'constant',[108.064516129032]
+MF7='mf7':'constant',[109.677419354839]
+MF8='mf8':'constant',[111.290322580645]
+MF9='mf9':'constant',[112.903225806452]
+MF10='mf10':'constant',[114.516129032258]
+MF11='mf11':'constant',[116.129032258064]
+MF12='mf12':'constant',[117.741935483871]
+MF13='mf13':'constant',[119.354838709677]
+MF14='mf14':'constant',[120.967741935484]
+MF15='mf15':'constant',[122.58064516129]
+MF16='mf16':'constant',[124.193548387097]
+MF17='mf17':'constant',[125.806451612903]
+MF18='mf18':'constant',[127.41935483871]
+MF19='mf19':'constant',[129.032258064516]
+MF20='mf20':'constant',[130.645161290323]
+MF21='mf21':'constant',[132.258064516129]
+MF22='mf22':'constant',[133.870967741935]
+MF23='mf23':'constant',[135.483870967742]
+MF24='mf24':'constant',[137.096774193548]
+MF25='mf25':'constant',[138.709677419355]
+MF26='mf26':'constant',[140.322580645161]
+MF27='mf27':'constant',[141.935483870968]
+MF28='mf28':'constant',[143.548387096774]
+MF29='mf29':'constant',[145.161290322581]
+MF30='mf30':'constant',[146.774193548387]
+MF31='mf31':'constant',[148.387096774194]
+MF32='mf32':'constant',[150]
+
+[Rules]
+1 1 1 1 1, 1 (1) : 1
+2 2 2 2 2, 2 (1) : 1
+1 1 1 1 2, 3 (1) : 1
+2 2 2 2 1, 4 (1) : 1
+1 1 1 2 1, 5 (1) : 1
+1 1 1 2 2, 6 (1) : 1
+1 1 2 1 1, 7 (1) : 1
+1 1 2 1 2, 8 (1) : 1
+1 1 2 2 1, 9 (1) : 1
+1 1 2 2 2, 10 (1) : 1
+1 2 1 1 1, 11 (1) : 1
+1 2 1 1 2, 12 (1) : 1
+1 2 1 2 1, 13 (1) : 1
+1 2 1 2 2, 14 (1) : 1
+1 2 2 1 1, 15 (1) : 1
+1 2 2 1 2, 16 (1) : 1
+1 2 2 2 1, 17 (1) : 1
+1 2 2 2 2, 18 (1) : 1
+2 1 1 1 1, 19 (1) : 1
+2 1 1 1 2, 20 (1) : 1
+2 1 1 2 1, 21 (1) : 1
+2 1 1 2 2, 22 (1) : 1
+2 1 2 1 1, 23 (1) : 1
+2 1 2 1 2, 24 (1) : 1
+2 1 2 2 1, 25 (1) : 1
+2 1 2 2 2, 26 (1) : 1
+2 2 1 1 1, 27 (1) : 1
+2 2 1 1 2, 28 (1) : 1
+2 2 1 2 1, 29 (1) : 1
+2 2 1 2 2, 30 (1) : 1
+2 2 2 1 1, 31 (1) : 1
+2 2 2 1 2, 32 (1) : 1
